@@ -4,7 +4,7 @@
 
 **当前为测试版。** 自主开发的源码暂不公开。本仓库提供程序、资源更新和使用说明。
 
-测试程序正在进行发布前验证，本页目前提供资源包　·　[查看所有发布](https://github.com/aoerla7/Morimens-MAA-Resources/releases)　·　[完整项目声明与使用须知](DISCLAIMER.md)　·　[反馈问题](https://github.com/aoerla7/Morimens-MAA-Resources/issues)
+[下载测试版](https://github.com/aoerla7/Morimens-MAA-Resources/releases/tag/beta-app-20261215)　·　[查看所有发布](https://github.com/aoerla7/Morimens-MAA-Resources/releases)　·　[完整项目声明与使用须知](DISCLAIMER.md)　·　[反馈问题](https://github.com/aoerla7/Morimens-MAA-Resources/issues)
 
 ## 目前存在的问题
 
